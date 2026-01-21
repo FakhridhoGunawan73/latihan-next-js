@@ -12,6 +12,7 @@ export default function ProductCard({ product }) {
             <h2 className="font-bold mt-2">{product.title}</h2>
             <p className="text-gray-500">{product.category.name}</p>
             <p className="text-blue-500">${product.price}</p>
+            <p className="text-blue-500">{product.description}</p>
         </div>
 
     );
